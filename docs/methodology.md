@@ -1,0 +1,4 @@
+# Methodology
+Validate schema, unique IDs, missing values, finite values, hours and GPA ranges, and stress categories. Summarize the full dataset without imputation. Use ten equal-width activity bins; suppress mean GPA for bins with fewer than ten observations in the interactive line chart. Show individual observations and Pearson correlations. Segment at the selected empirical GPA percentile, including ties in the upper group. Compare group means and show group sizes. Stress bubbles represent group means and counts, not individual causal effects.
+
+The original notebook labeled maximum mean bins optimal. This revision removes that interpretation and adds sample-size safeguards. Daily activity hours sum to 24, so predictors are constrained and correlations cannot be interpreted independently. Dataset generation, sampling, and licensing remain unverified. No predictive or causal model is claimed.

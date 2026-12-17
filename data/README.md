@@ -1,0 +1,2 @@
+# Data acquisition
+Place the original `student_lifestyle_dataset.csv` here. The original course notebook used this filename. Search Kaggle for Student Lifestyle Dataset and verify the eight columns and 2,000 records against the data dictionary. Exact publisher, license, and generation process are unverified; the raw CSV is excluded from distribution. Do not substitute a different dataset without documenting it.
